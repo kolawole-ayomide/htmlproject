@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" lang="en">
+    <title>Lecture2</title>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="">
+
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+      }
+
+      td {
+        border: 1px solid #000;
+        padding: 5px;
+        text-align: justify;
+      }
+
+      tr:nth-child(even) {
+        background-color: black;
+        color: white;
+      }
+      
+    </style>
+  </head>
+
+  <body>
+    <!-- TABLES -->
+    <table>
+      <thead>
+        <tr>
+          <td>Company</td>
+          <td>First name</td>
+          <td>Last name</td>
+          <td>Email</td>
+          <td>Country</td>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Enegxi</td>
+          <td>ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Country</td>
+        </tr>
+
+        <tr>
+          <td>Enegxi</td>
+          <td>ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Country</td>
+        </tr>
+
+        <tr>
+          <td>Enegxi</td>
+          <td>ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Country</td>
+        </tr>
+
+        <tr>
+          <td>Enegxi</td>
+          <td>ola</td>
+          <td>Osb</td>
+          <td>osb@gmail.com</td>
+          <td>Country</td>
+        </tr>
+
+        <tr>
+          <td>Adewale company</td>
+          <td>ojo</td>
+          <td>dada</td>
+          <td>dada@gmail.com</td>
+          <td>UK</td>
+        </tr>
+      </tbody>
+
+      <!-- T FOOTER -->
+      <tfoot>
+        <tr>
+          <td></td>
+          <td></td>
+          <td>Sum</td>
+          <td>6</td>
+          <td></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <br />
+
+    <!-- FORMS   -->
+    <input type="email" />
+    <input type="Number" />
+    <input type="password" />
+    <input type="image" />
+    <input type="range" />
+    <input type="color" />
+    <input type="checkbox" />
+    <input type="checkbox" />
+    <input type="search" />
+    <input type="datetime-local" />
+
+    <!-- LOGIN PAGE -->
+
+    <section>
+      <form>
+        <div>
+          <label for="email">Email</label>
+          <br />
+          <input type="email"/>
+        </div>
+
+        <div>
+          <label for="password">password</label>
+          <br />
+          <input type="password" title="" placeholder="" autocorrect="off" />
+        </div>
+
+        <div>
+          <input aria-label="remember-me" type="checkbox" />
+          <label>Remember me</label>
+
+          <br />
+        </div>
+        <br />
+
+        <button type="button">LOGIN</button>
+      </form>
+    </section>
+
+    <br />
+    <!-- TEXT AREA -->
+
+    <textarea rows="5" cols="20"> </textarea>
+    <br />
+
+    <!-- SELECT INPUT -->
+    <label for="countries"></label>
+    <select>
+      <option>Nigeria</option>
+      <option>USA</option>
+      <option>Uk</option>
+      <option>Canada</option>
+    </select>
+
+    <!-- WITH OPTION GROUPS -->
+    <select>
+      <optgroup label="africa">
+        <option>kenya</option>
+        <option>morocco</option>
+        <option>Nigeria</option>
+        <option>Zambia</option>
+      </optgroup>
+
+      <optgroup label="Asia">
+        <option>china</option>
+        <option>Iran</option>
+        <option>Iraq</option>
+        <option>Phillipine</option>
+      </optgroup>
+    </select>
+    <br />
+
+    <!-- FORM VALIDATION -->
+    <input value="AYOMIDE" readonly minlength="11" maxlength="11" />
+
+    <form>
+      <input
+        autocomplete="tel"
+        placeholder="Enter your number here"
+        type="tel"
+        required
+        minlength="11"
+        maxlength="11"
+      />
+      <br />
+      <input pattern="[A-Za-z0-9]{3}" type="text" />
+      <input type="submit" />
+    </form>
+  </body>
+</html>

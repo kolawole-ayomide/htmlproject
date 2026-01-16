@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Ayo project</title>
+<meta charset="UTF-8" lang="English"/>
+<meta name="viewport" content="width=device-width" initial scale="1.0"/>
+<link rel="stylesheet" href="style3.css"/>
+<style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+      }
+
+      td {
+        border: 1px solid #000;
+        padding: 5px;
+        text-align: justify;
+      }
+
+      tr:nth-child(even) {
+        background-color: #136e39;
+        color: white;
+      }
+      
+    </style>
+
+</head>
+<body>
+<!-- TABLES -->
+ <table>
+    <thead>
+        <tr>
+            <td>Company</td>
+            <td>First name</td>
+            <td>Last name</td>
+            <td>Email</td>
+            <td>Country</td>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+          <td>oyindamola wears</td>
+            <td>Ajala</td>
+            <td>kudirat</td>
+            <td>ajalaoyin@gmail.com</td>
+            <td>Nigeria</td>  
+        </tr>
+        <tr>
+          <td>Rufus Giwa</td>
+            <td>owomade</td>
+            <td>tope</td>
+            <td>ayo4real26@gmail.com</td>
+            <td>Nigeria</td>  
+        </tr>
+        <tr>
+          <td>akungba akoko</td>
+            <td>tobi</td>
+            <td>ojo</td>
+            <td>admin@gmail.com</td>
+            <td>Nigeria</td>   
+        </tr>
+        <tr>
+          <td>Adeyemi college</td>
+            <td>oluwole</td>
+            <td>olusegun</td>
+            <td>oluwole6@gmail.com</td>
+            <td>Nigeria</td>   
+        </tr>
+        <tr>
+           <td>osutech</td>
+            <td>David</td>
+            <td>ojo</td>
+            <td>davidojo6@gmail.com</td>
+            <td>Nigeria</td>  
+        </tr>
+    </tbody>
+
+    <!-- T FOOTER -->
+     <tfoot>
+        <tr>
+            <td></td>
+            <td></td>
+            <td>sum</td>
+            <td>7</td>
+            <td></td>
+        </tr>
+     </tfoot>
+ </table>
+
+ <!-- FORMS -->
+  <input type="email"/>
+  <input type="number"/>
+  <input type="password"/>
+  <input type="image"/>
+  <input type="range"/>
+  <input type="color"/>
+  <input type="checkbox"/>
+  <br/>
+  <input type="search"/>
+  <input type="date"/>
+  <input type="datetime"/>
+  <input type="datetime-local"/>
+  <input type="file"/>
+  <input type="hidden"/>
+  <br/>
+  <input type="month"/>
+  <br/>
+  <input type="radio"/>
+  <input type="reset"/>
+  <input type="submit"/>
+  <input type="tel"/>
+  <br/>
+  <input type="text"/>
+  <input type="time"/>
+  <input type="url"/>
+  <input type="week"/>
+
+  <!-- LOGIN PAGE -->
+   <section>
+    <form>
+        <div>
+            <label for="email">Email</label>
+            <input type="email">
+        </div>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" title="" placeholder="" autocorrect="off">
+        </div>
+        <div>
+            <input aria-label="remember-me" type="checkbox"/>
+            <label>Remember Me</label>
+        </div>
+
+        <button type="button">LOGIN</button>
+    </form>
+   </section>
+   <br/>
+   <!-- TEXT AREA -->
+    <textarea rows="10" cols="20"></textarea>
+<br/>
+<!-- SELECT INPUT -->
+ <label for="countries"></label>
+ <select>
+    <option>Nigeria</option>
+    <option>USA</option>
+    <option>Uk</option>
+    <option>Canada</option>
+ </select>
+
+ <!-- WITH OPTION GROUPS -->
+  <select>
+    <optgroup label="Animal">
+        <option>Tiger</option>
+    <option>monkey</option>
+    <option>dog</option>
+    <option>horse</option>
+    </optgroup>
+
+    <optgroup label="name">
+        <option>Iseoluwa</option>
+    <option>iyanu</option>
+    <option>seun</option>
+    <option>iya oko</option>
+    </optgroup>
+  </select>
+
+  <!-- FORM VALIDATION -->
+    <input value="AYOMIDE" readonly minlength="11" maxlength="11" />
+
+    <form>
+      <input
+        autocomplete="tel"
+        placeholder="Enter your number here"
+        type="tel"
+        required
+        minlength="11"
+        maxlength="11"
+      />
+      <br />
+      <input pattern="[A-Za-z0-9]{3}" type="text" />
+      <input type="submit" />
+
+
+</body>
+
+</html>
